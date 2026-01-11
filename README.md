@@ -207,6 +207,8 @@ The tool decodes Samsung's FSV (Field Service Value) settings into human-readabl
 
 Run `python fsv_settings.py --reference` to see all documented settings.
 
+> **Note**: SmartThings only exposes a subset of FSV settings (~20 values). Your physical controller panel has access to many more settings that aren't available via the API. For example, FSV 1062 and other settings visible on the panel may not appear here.
+
 ## Troubleshooting
 
 **"No token found"**
