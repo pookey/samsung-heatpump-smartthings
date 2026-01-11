@@ -118,14 +118,14 @@ FSV_SETTINGS = {
         "category": "Weather Compensation"
     },
     "2021": {
-        "name": "WC Heating: Water Temp at Low OAT",
+        "name": "WC Heating: Water Temp at Low Outside Temp",
         "description": "Target water temperature when outdoor temp is at low point (2011)",
         "default": 40,
         "unit": "°C",
         "category": "Weather Compensation"
     },
     "2022": {
-        "name": "WC Heating: Water Temp at High OAT",
+        "name": "WC Heating: Water Temp at High Outside Temp",
         "description": "Target water temperature when outdoor temp is at high point (2012)",
         "default": 30,
         "unit": "°C",
@@ -134,14 +134,14 @@ FSV_SETTINGS = {
 
     # Weather Compensation - Cooling Curve Points (or Zone 2 Heating)
     "2031": {
-        "name": "WC Zone2/Cooling: Water Temp at Low OAT",
+        "name": "WC Zone2/Cooling: Water Temp at Low Outside Temp",
         "description": "Zone 2 or cooling water temp at low outdoor temperature",
         "default": 50,
         "unit": "°C",
         "category": "Weather Compensation"
     },
     "2032": {
-        "name": "WC Zone2/Cooling: Water Temp at High OAT",
+        "name": "WC Zone2/Cooling: Water Temp at High Outside Temp",
         "description": "Zone 2 or cooling water temp at high outdoor temperature",
         "default": 35,
         "unit": "°C",
@@ -288,11 +288,11 @@ FSV_SETTINGS = {
         "category": "System Settings",
         "values": {
             0: "DHW Priority",
-            1: "Heating Priority (when OAT < FSV 4012)"
+            1: "Heating Priority (when outside temp < FSV 4012)"
         }
     },
     "4012": {
-        "name": "Heating Priority OAT Threshold",
+        "name": "Heating Priority Outside Temp Threshold",
         "description": "Outdoor temp below which heating gets priority (if 4011=1)",
         "default": 0,
         "unit": "°C",

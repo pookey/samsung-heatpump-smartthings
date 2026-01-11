@@ -84,9 +84,9 @@ Weather Compensation
            Value: -3°C (range: -20-5°C)
   FSV 2012: WC Heating: High Outdoor Temp
            Value: 17°C (range: 10-20°C)
-  FSV 2021: WC Heating: Water Temp at Low OAT
+  FSV 2021: WC Heating: Water Temp at Low Outside Temp
            Value: 40°C (range: 17-75°C)
-  FSV 2022: WC Heating: Water Temp at High OAT
+  FSV 2022: WC Heating: Water Temp at High Outside Temp
            Value: 30°C (range: 17-75°C)
 
 DHW Settings
@@ -208,6 +208,25 @@ The tool decodes Samsung's FSV (Field Service Value) settings into human-readabl
 Run `python fsv_settings.py --reference` to see all documented settings.
 
 > **Note**: SmartThings only exposes a subset of FSV settings (~20 values). Your physical controller panel has access to many more settings that aren't available via the API. For example, FSV 1062 and other settings visible on the panel may not appear here.
+
+## Glossary
+
+| Abbreviation | Meaning |
+|--------------|---------|
+| **WC** | Weather Compensation - automatically adjusts flow temperature based on outside temperature |
+| **DHW** | Domestic Hot Water - your hot water tank/cylinder |
+| **LWT** | Leaving Water Temperature - the temperature of water leaving the heat pump |
+| **FSV** | Field Service Value - installer-level settings |
+
+### Weather Compensation Explained
+
+Weather compensation adjusts how hot your heating water is based on the outside temperature. The colder it is outside, the hotter the water needs to be.
+
+Your heat pump has two points that define this curve:
+- **Low point** (FSV 2011/2021): When outside temp is -3°C → heat water to 40°C
+- **High point** (FSV 2012/2022): When outside temp is 17°C → heat water to 30°C
+
+The heat pump interpolates between these points. This saves energy because you're not heating water hotter than necessary.
 
 ## Troubleshooting
 
