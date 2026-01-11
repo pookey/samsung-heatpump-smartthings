@@ -1,0 +1,12 @@
+# Config contains secrets
+config.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+*.log
+*.jsonl
+*.csv
